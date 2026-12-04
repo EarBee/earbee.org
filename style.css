@@ -1339,6 +1339,22 @@ main > .post {
   height: 100%;
   border: 0;
 }
+/* A screenshot (.shot) or a clip (.clip) in a post, recorded in EarBee's two
+   themes like the home page's, so download.js shows the page's mode: the
+   column's width, and one frame round it (the picture's own, as any in a
+   post, or the clip's). */
+.post-body .shot {
+  width: auto;
+  margin: 0 0 20px;
+}
+.post-body .clip {
+  border-radius: var(--radius-sm);
+}
+.post-body .clip video {
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+}
 .post-body figcaption {
   margin-top: 8px;
   color: var(--muted);
