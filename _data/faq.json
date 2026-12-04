@@ -13,7 +13,7 @@
   },
   {
     "q": "Can I learn from a YouTube video with it?",
-    "a": "Yes. Paste a link or search by name, and EarBee opens the video, or only its sound. A video's chapters become marked sections, and the picture stays in sync at any speed."
+    "a": "Yes. Paste a link or search by name, and EarBee opens the video, or only its sound, in the quality you choose. A video's chapters become marked sections, and the picture stays in sync at any speed."
   },
   {
     "q": "What files does it open?",
@@ -38,11 +38,11 @@
   },
   {
     "q": "Can I save my work?",
-    "a": "Yes. A project file keeps your marks, loop, speed and EQ, with or without the song in it."
+    "a": "Yes. A project file keeps your marks, loop, speed and EQ, with or without the song in it. If EarBee closes or crashes before you save, it offers your last session back when it starts."
   },
   {
     "q": "How do I get in touch?",
-    "a": "Email contact@earbee.org: a question, an idea, a bug, or just what you're learning with it.",
+    "a": "Email contact@earbee.org: a question, an idea, a bug, or just what you're learning with it. For a bug, Report a bug in the app copies its log for you.",
     "link": { "href": "mailto:contact@earbee.org", "text": "Write an email" }
   }
 ]
