@@ -3,7 +3,6 @@ title: "How to isolate the bass in a song (free, on your computer)"
 description: "Want the bass on its own? How to isolate bass in a song with stem separation, how clean it gets, which app to use, and how to mute it to play along."
 keyword: "how to isolate bass in a song"
 date: 2026-12-13
-draft: true
 ---
 
 To isolate the bass in a song, use stem separation: an AI model splits the recording into its instruments, called stems, and you play the bass stem on its own. It works on any recording, it's usually clean enough to learn the bass line from, and it can be done for free on your own computer. Mute the bass stem instead, and you have the song without the bass, to play along with.
