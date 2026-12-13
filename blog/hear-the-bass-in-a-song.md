@@ -38,7 +38,7 @@ An EQ turns a range of notes up or down, but everything in that range comes alon
 
 It isn't perfect. The model is guessing what belongs to the bass, so you may hear traces of the kick drum or the guitar in it, and a note here and there can sound thin or smeared. For working out a bass line, though, it's usually more than clean enough, and much clearer than the full mix.
 
-In [EarBee](/), the separation runs on your computer, for the whole song or only the loop you're working on, and the stems keep in step at any speed or pitch. So you can solo the bass, slow it down and shift it up an octave, all at once.
+In [EarBee](/), the separation runs on your computer, for the whole song or only the loop you're working on, and the stems keep in step at any speed or pitch. So you can solo the bass, slow it down and shift it up an octave, all at once. Here's [how to isolate the bass in a song](/blog/isolate-bass-in-a-song/), step by step, and how to mute it to play along.
 
 ## 4. Shift it up an octave
 
