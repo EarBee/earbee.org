@@ -17,7 +17,7 @@ A finished song is a mix: every instrument added together into one recording, li
 
 The old way was an equaliser (EQ): turn down everything above the low end and keep what's left. It helps, but an EQ can't tell instruments apart, only ranges of notes. The kick drum, the low notes of the guitar and the piano's left hand sit in the same range as the bass, so they come along with it.
 
-Stem separation listens for the instruments themselves. A model trained on many recordings guesses which sound belongs to which instrument, and splits the song into parts: usually the vocals, the drums, the bass and the rest, and in some models the guitar and the piano too. That's what makes a bass-only track possible from any recording, not only the few songs whose studio tracks you can find.
+Stem separation listens for the instruments themselves. A model trained on many recordings guesses which sound belongs to which instrument, and splits the song into parts: usually the vocals, the drums, the bass and the rest, and in some models the guitar and the piano too. That's what makes a bass-only track possible from any recording, not only the few songs whose studio tracks you can find. The guitar works the same way, though it's harder to get out cleanly: here's [how to isolate guitar in a song](/blog/isolate-guitar-in-a-song/).
 
 ## How to isolate the bass in a song, step by step
 

@@ -28,18 +28,18 @@ How good were the chords? Opinions differed. One [user](https://alternativeto.ne
 
 ## Side by side
 
-| What                         | EarBee                                | Riffstation Pro (when it was sold)            |
-| ---------------------------- | ------------------------------------- | --------------------------------------------- |
-| Price                        | Free                                  | $34.99, then free, then withdrawn             |
-| Can you get it today?        | Yes                                   | Not officially                                |
-| Systems                      | Windows, macOS, Linux                 | Windows, macOS                                |
-| Opens                        | Audio, video, YouTube links           | Audio files (YouTube only in the web version) |
-| Slower or faster, same pitch | Yes                                   | Yes                                           |
-| Pitch shift                  | Yes                                   | Yes                                           |
-| Loops                        | Drawn on a waveform                   | Yes                                           |
-| Finds the beats and bars     | Yes                                   | A metronome synced to the song                |
-| Detects the chords           | No                                    | Yes                                           |
-| Isolates a guitar or a voice | Yes, by splitting the song into stems | Yes                                           |
+| What                         | EarBee                                                                   | Riffstation Pro (when it was sold)            |
+| ---------------------------- | ------------------------------------------------------------------------ | --------------------------------------------- |
+| Price                        | Free                                                                     | $34.99, then free, then withdrawn             |
+| Can you get it today?        | Yes                                                                      | Not officially                                |
+| Systems                      | Windows, macOS, Linux                                                    | Windows, macOS                                |
+| Opens                        | Audio, video, YouTube links                                              | Audio files (YouTube only in the web version) |
+| Slower or faster, same pitch | Yes                                                                      | Yes                                           |
+| Pitch shift                  | Yes                                                                      | Yes                                           |
+| Loops                        | Drawn on a waveform                                                      | Yes                                           |
+| Finds the beats and bars     | Yes                                                                      | A metronome synced to the song                |
+| Detects the chords           | No                                                                       | Yes                                           |
+| Isolates a guitar or a voice | Yes, by [splitting the song into stems](/blog/isolate-guitar-in-a-song/) | Yes                                           |
 
 ## Why EarBee doesn't detect chords
 
