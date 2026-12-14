@@ -3,7 +3,6 @@ title: "How to isolate guitar in a song (free, on your computer)"
 description: "Want the guitar on its own? How to isolate guitar in a song with stem separation, why it's harder than the bass, two guitars apart, and playing along."
 keyword: "how to isolate guitar in a song"
 date: 2026-12-14
-draft: true
 ---
 
 To isolate the guitar in a song, use stem separation: an AI model splits the recording into its instruments, called stems, and you play the guitar stem on its own. It works on any recording, and it can be done for free on your own computer. Expect it to be rougher than an isolated bass or vocal, though, and expect every guitar in the song to come out together, in one stem. Mute the guitar stem instead, and you have the song without the guitar, to play along with.
