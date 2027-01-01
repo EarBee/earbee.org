@@ -41,6 +41,10 @@
     "a": "Yes. A project file keeps your marks, loop, speed and EQ, with or without the song in it. If EarBee closes or crashes before you save, it offers your last session back when it starts."
   },
   {
+    "q": "Can I change the keyboard shortcuts?",
+    "a": "Yes, nearly all of them: set your own keys in Settings. EarBee also shows each key as your keyboard prints it, so the list is right on keyboards that aren't American too."
+  },
+  {
     "q": "How do I get in touch?",
     "a": "Email contact@earbee.org: a question, an idea, a bug, or just what you're learning with it. For a bug, Report a bug in the app copies its log for you.",
     "link": { "href": "mailto:contact@earbee.org", "text": "Write an email" }
