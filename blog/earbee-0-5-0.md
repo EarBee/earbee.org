@@ -63,4 +63,4 @@ If you already have EarBee on Windows or Linux, it updates itself. On a Mac, it 
 
 If you don't have it yet: there's [no trial, no paid version and no account](/#free). It runs on Windows, macOS and Linux: [download it here](/#download). If you're new to learning songs by ear, start with [how to loop a part of a song](/blog/loop-a-part-of-a-song/) or [easy songs to transcribe](/blog/easy-songs-to-transcribe/).
 
-And if something's missing or broken, write to me at contact@earbee.org. As you can see, it works.
+And if something's missing or broken, write to me at contact@earbee.org, or report the bug [on GitHub](https://github.com/wiktor-rocks/earbee/issues). As you can see, it works.
