@@ -2,7 +2,6 @@
 title: "EarBee 0.5.0: undo, your own shortcuts and safer projects"
 description: "What's new in EarBee 0.5.0: undo and redo, your own keyboard shortcuts, the controls in a bar for a wider waveform, and projects that are safer to save."
 date: 2027-01-02
-draft: true
 ---
 
 EarBee 0.5.0 is out. [EarBee](/) is a free, open-source player for learning songs by ear, and most of what's new in this version is there because somebody wrote to me and asked for it. Below: what's new, what's fixed, and how to get it.
