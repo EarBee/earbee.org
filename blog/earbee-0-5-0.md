@@ -1,6 +1,7 @@
 ---
 title: "EarBee 0.5.0: undo, your own shortcuts and safer projects"
 description: "What's new in EarBee 0.5.0: undo and redo, your own keyboard shortcuts, the controls in a bar for a wider waveform, and projects that are safer to save."
+keyword: "EarBee 0.5.0"
 date: 2027-01-02
 ---
 
